@@ -146,7 +146,7 @@ The site does not claim access to proprietary Claude, Gemini, or DeepSeek produc
 <!-- generated-pricing:start -->
 ## Model pricing snapshot
 
-Rates below are USD per one million tokens, regenerated from https://models.dev/api.json and verified 2026-11-13. The browser refreshes them from the same source at runtime. Long-context tiers and provider terms can still change a final bill.
+Rates below are USD per one million tokens, regenerated from https://models.dev/api.json and verified 2026-11-30. The browser refreshes them from the same source at runtime. Long-context tiers and provider terms can still change a final bill.
 
 | Model | Provider | Input | Cached input | Output | Context |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -177,13 +177,12 @@ Rates below are USD per one million tokens, regenerated from https://models.dev/
 | Qwen3.8 Flash | Qwen | $0.15 | $0.02 | $0.47 | 1,000,000 |
 | Qwen3.8 Max | Qwen | $2.00 | $0.25 | $6.00 | 1,000,000 |
 | Qwen3.7 Flash | Qwen | $0.03 | $0.006 | $0.13 | 1,000,000 |
-| Qwen3.7 Plus | Qwen | $0.40 | $0.08 | $1.60 | 1,000,000 |
-| Qwen3.7 Max | Qwen | $2.50 | $0.50 | $7.50 | 1,000,000 |
 | Kimi K3.1 Pro | Moonshot Kimi | $2.00 | $0.20 | $10.00 | 1,048,576 |
 | Kimi K3 | Moonshot Kimi | $3.00 | $0.30 | $15.00 | 1,048,576 |
 | Grok 4.7 | xAI Grok | $2.00 | $0.50 | $6.00 | 500,000 |
 | Grok 4.6 | xAI Grok | $2.00 | $0.50 | $6.00 | 500,000 |
 | Grok 4.5 | xAI Grok | $2.00 | $0.30 | $6.00 | 500,000 |
+| GLM-5.3-FlashX-Legal | Z.ai GLM | $0.37 | $0.07 | $1.25 | 1,000,000 |
 | GLM-5.3-FlashX | Z.ai GLM | $0.37 | $0.07 | $1.25 | 1,000,000 |
 | GLM-5.3-Flash | Z.ai GLM | $0.15 | $0.03 | $0.50 | 1,000,000 |
 | GLM-5.3 | Z.ai GLM | $1.40 | $0.26 | $4.40 | 1,000,000 |
@@ -192,7 +191,7 @@ Rates below are USD per one million tokens, regenerated from https://models.dev/
 | Muse Wonder | Meta | $4.00 | $0.20 | $20.00 | 1,048,576 |
 | Muse Spark 1.3 | Meta | $1.25 | $0.15 | $4.25 | 1,048,576 |
 
-Models with a long-context tier: GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna, GPT-6 Sol, GPT-6 Astra, GPT-5.6 Luna, GPT-5.6 Sol, GPT-5.6 Terra, Claude Haiku 5.5, Gemini 2.5 Pro, Qwen3.7 Flash, Qwen3.7 Plus, Grok 4.7, Grok 4.6, Grok 4.5, Muse Ember. Above the tier threshold the higher rate applies to the whole request.
+Models with a long-context tier: GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna, GPT-6 Sol, GPT-6 Astra, GPT-5.6 Luna, GPT-5.6 Sol, GPT-5.6 Terra, Claude Haiku 5.5, Gemini 2.5 Pro, Qwen3.7 Flash, Grok 4.7, Grok 4.6, Grok 4.5, Muse Ember. Above the tier threshold the higher rate applies to the whole request.
 
 Google: Gemini 4 Argon and Carbon introductory rates run through November 30, 2026. Google lists doubled standard input and output rates from December 1, 2026.
 
